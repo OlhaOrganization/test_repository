@@ -12,5 +12,7 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v4
 
-      - name: Wait 60 seconds
-        run: sleep 30
+
+      - name: Wait 30 seconds
+        run: sleep 60
+
