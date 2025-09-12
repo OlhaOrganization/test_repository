@@ -2,6 +2,7 @@ name: Wait One Minute
 
 on:
   pull_request:
+  merge_group:
 
 jobs:
   wait:
