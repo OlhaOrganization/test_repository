@@ -1,0 +1,14 @@
+name: Wait One Minute
+
+on:
+  pull_request:
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Wait 60 seconds
+        run: sleep 60
