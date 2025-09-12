@@ -5,6 +5,7 @@ on:
 
 jobs:
   wait:
+    name: one_check
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
